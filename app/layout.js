@@ -19,7 +19,7 @@ const autor = {
   "@type": "Person",
   "@id": `${SITIO}/#autor`,
   name: "Josué Borges Diaz",
-  email: "esbdggpets@store-esbdgg.com",
+  email: "ESBDGGFe@web.store-esbdgg.com",
   worksFor: {
     "@type": "Organization",
     name: "ESBDGG Ecosistema",

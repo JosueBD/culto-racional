@@ -30,7 +30,7 @@ export default function PoliticaDePrivacidad() {
             enseñanza (Introducción, Puertas, Atrios, Lugar Santo, Lugar Santísimo, Final) sobre
             acción de gracias, alabanza, bendición y adoración.
           </p>
-          <p style={{ marginTop: "8px" }}>Contacto: esbdggpets@store-esbdgg.com</p>
+          <p style={{ marginTop: "8px" }}>Contacto: ESBDGGFe@web.store-esbdgg.com</p>
         </section>
 
         <section style={{ marginTop: "32px" }}>
@@ -69,7 +69,7 @@ export default function PoliticaDePrivacidad() {
           <p style={{ marginTop: "8px", lineHeight: 1.6 }}>
             Puedes restablecer tu progreso o cerrar sesión desde la propia aplicación en cualquier
             momento. Si quieres que eliminemos tu cuenta por completo, escríbenos a
-            esbdggpets@store-esbdgg.com.
+            ESBDGGFe@web.store-esbdgg.com.
           </p>
         </section>
 

@@ -19,7 +19,7 @@ export default function Contacto() {
         <section style={{ marginTop: "32px" }}>
           <h2 style={dorado}>Correo electrónico</h2>
           <p style={parrafo}>
-            <a href="mailto:esbdggpets@store-esbdgg.com" style={{ ...dorado, textDecoration: "underline" }}>esbdggpets@store-esbdgg.com</a>
+            <a href="mailto:ESBDGGFe@web.store-esbdgg.com" style={{ ...dorado, textDecoration: "underline" }}>ESBDGGFe@web.store-esbdgg.com</a>
           </p>
           <p style={parrafo}>
             Escríbenos para dudas sobre el recorrido, sugerencias, problemas con tu cuenta o si
