@@ -51,6 +51,8 @@ export default function QuienesSomos() {
           {" · "}
           <a href="/politica-de-privacidad/" style={{ ...dorado, textDecoration: "underline" }}>Política de Privacidad</a>
           {" · "}
+          <a href="/terminos/" style={{ ...dorado, textDecoration: "underline" }}>Términos de uso</a>
+          {" · "}
           <a href="/" style={{ ...dorado, textDecoration: "underline" }}>Volver al inicio</a>
         </p>
       </div>

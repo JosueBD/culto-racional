@@ -67,6 +67,7 @@ export default function Home() {
   if (isSyncing) {
     return (
       <div className="background" style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', color: 'white', textAlign: 'center', padding: '24px', textShadow: '0 2px 8px rgba(0,0,0,0.8)' }}>
+        <link rel="canonical" href="https://culto-racional.store-esbdgg.com/" />
         <h1>Culto Racional</h1>
         <p>El Tabernáculo de David Reedificado</p>
         <p style={{ maxWidth: '560px' }}>Recorrido progresivo por puertas, atrios, lugar santo y lugar santísimo: acción de gracias, alabanza, bendición y adoración.</p>
@@ -77,6 +78,7 @@ export default function Home() {
 
   return (
     <main className="background">
+      <link rel="canonical" href="https://culto-racional.store-esbdgg.com/" />
       {!showInfo && <StageAudio src="/audio/fondo.mp3" />}
       
       {!showInfo && !isAuthOpen && <NavBar />}

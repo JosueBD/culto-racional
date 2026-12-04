@@ -27,6 +27,25 @@ const autor = {
   },
 };
 
+const organizacion = {
+  "@type": "Organization",
+  "@id": `${SITIO}/#organizacion`,
+  name: "Culto Racional",
+  url: `${SITIO}/`,
+  logo: `${SITIO}/og/portada.jpg`,
+  email: "ESBDGGFe@web.store-esbdgg.com",
+  description: "Aplicación web gratuita de enseñanza bíblica sobre el culto racional de Romanos 12:1.",
+  founder: { "@id": `${SITIO}/#autor` },
+  parentOrganization: autor.worksFor,
+  contactPoint: {
+    "@type": "ContactPoint",
+    contactType: "atención al usuario",
+    email: "ESBDGGFe@web.store-esbdgg.com",
+    url: `${SITIO}/contacto/`,
+    availableLanguage: "es",
+  },
+};
+
 const jsonLd = {
   "@context": "https://schema.org",
   "@graph": [
@@ -38,7 +57,7 @@ const jsonLd = {
       inLanguage: "es",
       description: metadata.description,
       author: { "@id": `${SITIO}/#autor` },
-      publisher: { "@id": `${SITIO}/#autor` },
+      publisher: { "@id": `${SITIO}/#organizacion` },
     },
     {
       "@type": "WebApplication",
@@ -52,6 +71,7 @@ const jsonLd = {
       about: "Romanos 12:1 — acción de gracias, alabanza, bendición y adoración",
       author: { "@id": `${SITIO}/#autor` },
     },
+    organizacion,
     autor,
   ],
 };

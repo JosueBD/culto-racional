@@ -51,6 +51,7 @@ export default function ClientShell({ children }) {
       >
         <a href="/quienes-somos/" style={{ color: "white", textDecoration: "none" }}>Quiénes somos</a>
         <a href="/contacto/" style={{ color: "white", textDecoration: "none" }}>Contacto</a>
+        <a href="/terminos/" style={{ color: "white", textDecoration: "none" }}>Términos de uso</a>
         <a href="/politica-de-privacidad/" style={{ color: "white", textDecoration: "none" }}>Política de Privacidad</a>
       </nav>
     </AudioProvider>
