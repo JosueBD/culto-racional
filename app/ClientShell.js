@@ -35,20 +35,24 @@ export default function ClientShell({ children }) {
         ESBDGG Ecosistema →
       </a>
 
-      <a href="/politica-de-privacidad"
+      <nav aria-label="Información del sitio"
         style={{
           position: "fixed",
           bottom: "20px",
           right: "20px",
           zIndex: 1000,
-          color: "white",
+          display: "flex",
+          flexDirection: "column",
+          alignItems: "flex-end",
+          gap: "4px",
           fontSize: "13px",
-          textDecoration: "none",
           opacity: 0.7,
         }}
       >
-        Política de Privacidad
-      </a>
+        <a href="/quienes-somos/" style={{ color: "white", textDecoration: "none" }}>Quiénes somos</a>
+        <a href="/contacto/" style={{ color: "white", textDecoration: "none" }}>Contacto</a>
+        <a href="/politica-de-privacidad/" style={{ color: "white", textDecoration: "none" }}>Política de Privacidad</a>
+      </nav>
     </AudioProvider>
   );
 }

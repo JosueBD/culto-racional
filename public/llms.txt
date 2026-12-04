@@ -1,0 +1,20 @@
+# Culto Racional
+
+> Aplicación web gratuita en español para reflexionar sobre el culto racional de Romanos 12:1. Recorrido progresivo por el Tabernáculo de David reedificado: acción de gracias, alabanza, bendición y adoración. Autor: Josué Borges Diaz (ESBDGG Ecosistema).
+
+Se puede usar como invitado o con una cuenta (correo y contraseña) para guardar el progreso entre dispositivos. No usa cookies de rastreo ni de terceros.
+
+## Recorrido
+- [Inicio](https://culto-racional.store-esbdgg.com/): portada y guía de inicio
+- [Introducción](https://culto-racional.store-esbdgg.com/introduccion/): qué es el culto racional
+- [Puertas](https://culto-racional.store-esbdgg.com/puertas/): acción de gracias
+- [Atrios](https://culto-racional.store-esbdgg.com/atrios/): alabanza
+- [Lugar Santo](https://culto-racional.store-esbdgg.com/lugar-santo/): bendición
+- [Lugar Santísimo](https://culto-racional.store-esbdgg.com/lugar-santisimo/): adoración
+- [Final](https://culto-racional.store-esbdgg.com/final/): cierre del recorrido
+
+## Información
+- [Quiénes somos](https://culto-racional.store-esbdgg.com/quienes-somos/)
+- [Contacto](https://culto-racional.store-esbdgg.com/contacto/): esbdggpets@store-esbdgg.com
+- [Política de Privacidad](https://culto-racional.store-esbdgg.com/politica-de-privacidad/)
+- [ESBDGG Ecosistema](https://store-esbdgg.com/pages/esbdgg-ecosistema): sitio oficial del autor

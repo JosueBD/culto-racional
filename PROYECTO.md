@@ -96,3 +96,11 @@ GUARDADO EN GIT el 2026-10-05: commit `cde985c` en la rama local `seo-visibilida
 - La rama `seo-visibilidad-google` se fusionó en `main` y `main` se subió a GitHub. Vercel sigue pausado: no se publicó nada.
 - 2026-10-05: `.htaccess` guardado en el repositorio como `public/.htaccess` (una línea: `ErrorDocument 404 /404.html`), igual al que Josué creó en Hostinger. `npm run build` lo copia a `out/.htaccess`, así cada subida de `out/` lo incluye. Ojo al arrastrar `out/` desde el Explorador de Windows: los archivos que empiezan por punto se ven, pero conviene comprobar que `.htaccess` va en la selección.
 - 2026-10-05: Search Console confirma el `sitemap.xml` releído ese día con 8 páginas descubiertas y estado "procesado correctamente" (captura de Josué). Punto cerrado.
+
+## 2026-12-03: preparación para IA (informe de escaneo 47/100, grado D), con el sí de Josué
+- Nuevas páginas `app/quienes-somos/page.js` y `app/contacto/page.js` (correo en texto, mismo estilo que la Política de Privacidad).
+- Pie (`app/ClientShell.js`): abajo a la derecha, en columna, «Quiénes somos», «Contacto», «Política de Privacidad».
+- JSON-LD en `app/layout.js` (todas las páginas): WebSite + WebApplication gratuita + Person (Josué Borges Diaz, ESBDGG Ecosistema). Sin `sameAs`: no hay perfiles externos confirmados para esta app.
+- `public/llms.txt` creado; `public/sitemap.xml` con 10 direcciones.
+- El `%5C` de `/og/portada.jpg` del informe no es fallo: viene de bots que leen el código interno de Next; la imagen responde 200.
+- `npm run build` pasó; probado en local en Chrome (portada, pie y las dos páginas). SIN COMMIT y SIN PUBLICAR: falta que Josué suba `out/` a Hostinger (con `.htaccess` y `llms.txt`), verificar en vivo y repetir el escaneo.
