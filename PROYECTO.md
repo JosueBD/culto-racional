@@ -107,3 +107,12 @@ GUARDADO EN GIT el 2026-10-05: commit `cde985c` en la rama local `seo-visibilida
 - 2026-12-03: correo de contacto corregido a `ESBDGGFe@web.store-esbdgg.com` (antes `esbdggpets@store-esbdgg.com`) en Contacto, Política de Privacidad, JSON-LD y llms.txt. Compilado; sin commit; falta subir `out/`.
 - 2026-12-03: Josué decide ELIMINAR el proyecto de Vercel (cambia la decisión del 2026-10-05). Nada del código depende de Vercel. Borrado por Josué el 2026-12-03; verificado: no aparece en Vercel y culto-racional.vercel.app da 404. Hostinger en 200.
 - 2026-12-03, segundo escaneo: 71/100 (grado C). Con el sí de Josué: canonical en la portada (`<link>` en los dos retornos de `app/page.js`, sin tocar lógica), Organization «Culto Racional» en el JSON-LD, `<lastmod>` en el sitemap (11 direcciones), `Content-Signal: search=yes, ai-input=yes, ai-train=no` en robots.txt y nueva página `app/terminos/page.js` (texto aprobado por Josué el 2026-12-03), enlazada en el pie, Contacto, Quiénes somos y llms.txt. Commit `a8d88f8`. PUBLICADO y verificado en vivo el 2026-12-03 (todo en 200, canonical, Organization, lastmod, Content-Signal). Falta: tercer escaneo.
+
+## SIGUIENTE SESIÓN (empezar aquí) — tercer escaneo del 2026-12-04: 80/100, grado B (antes 71 C, 47 D)
+Propuesto a Josué, pendiente de su sí:
+1. Teléfono y dirección en la ficha Organization: recomendado NO publicarlos (privacidad). Solo si Josué lo pide.
+2. `sameAs` (perfiles oficiales): preguntar a Josué qué redes o canales enlazar con Culto Racional. No inventarlos.
+3. Enlaces «Quiénes somos» y «Términos»: ya están en el HTML de la portada (`<nav>` fija en `app/ClientShell.js`), pero el escáner no los detecta. Propuesta: cambiar `<nav>` por `<footer>` estándar.
+4. Encabezado `Link` hacia `/llms.txt`: una línea en `public/.htaccess` (`Header add Link ...`, Hostinger con mod_headers).
+Descartado por ahora: Markdown para agentes, WebMCP y tarjeta MCP (no aportan a esta web).
+Después: compilar, Josué sube `out/`, verificar en vivo, commit y push, cuarto escaneo.
