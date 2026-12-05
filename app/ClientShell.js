@@ -2,6 +2,7 @@
 
 import { AnimatePresence, motion } from "framer-motion";
 import SoundToggle from "@/components/SoundToggle";
+import HerramientasAgentes from "@/components/HerramientasAgentes";
 import { AudioProvider } from "@/context/AudioContext";
 
 export default function ClientShell({ children }) {
@@ -19,6 +20,7 @@ export default function ClientShell({ children }) {
       </AnimatePresence>
 
       <SoundToggle />
+      <HerramientasAgentes />
 
       <footer aria-label="Información del sitio" className="pie-info">
         <a href="https://store-esbdgg.com/pages/esbdgg-ecosistema">ESBDGG Ecosistema</a>
