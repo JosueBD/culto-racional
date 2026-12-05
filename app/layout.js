@@ -37,6 +37,10 @@ const organizacion = {
   description: "Aplicación web gratuita de enseñanza bíblica sobre el culto racional de Romanos 12:1.",
   founder: { "@id": `${SITIO}/#autor` },
   parentOrganization: autor.worksFor,
+  sameAs: [
+    "https://www.youtube.com/channel/UC_dKjn-moXnteX4C4KbwOxA",
+    "https://www.youtube.com/channel/UCnkpqsXRu84GUU1TAbX-K-A",
+  ],
   contactPoint: {
     "@type": "ContactPoint",
     contactType: "atención al usuario",

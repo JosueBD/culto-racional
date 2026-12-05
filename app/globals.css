@@ -657,3 +657,56 @@ h3 {
 .glass-modal p strong {
     color: #fa9c05;
 }
+/* Pie con enlaces legales: panel de vidrio dorado */
+.pie-info {
+    position: fixed;
+    bottom: 120px;
+    right: 20px;
+    z-index: 1000;
+    display: flex;
+    flex-direction: column;
+    min-width: 170px;
+    padding: 4px;
+    border-radius: 14px;
+    background: rgba(20, 14, 2, 0.28);
+    border: 1px solid rgba(212, 175, 55, 0.25);
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+}
+
+.pie-info a {
+    color: #e8dcb5;
+    font-size: 12.5px;
+    letter-spacing: 0.02em;
+    text-decoration: none;
+    text-align: right;
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.7);
+    padding: 6px 12px;
+    border-radius: 9px;
+    transition: background 0.25s ease, color 0.25s ease;
+}
+
+.pie-info a + a {
+    border-top: 1px solid rgba(212, 175, 55, 0.15);
+}
+
+.pie-info a:hover,
+.pie-info a:focus-visible {
+    background: rgba(212, 175, 55, 0.18);
+    color: #fff;
+    outline: none;
+}
+
+@media (max-width: 768px) {
+    .pie-info {
+        min-width: 0;
+        padding: 4px;
+        bottom: 80px;
+        right: 12px;
+    }
+    .pie-info a {
+        font-size: 11.5px;
+        padding: 6px 10px;
+    }
+}

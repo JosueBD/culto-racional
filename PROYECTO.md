@@ -109,10 +109,10 @@ GUARDADO EN GIT el 2026-10-05: commit `cde985c` en la rama local `seo-visibilida
 - 2026-12-03, segundo escaneo: 71/100 (grado C). Con el sí de Josué: canonical en la portada (`<link>` en los dos retornos de `app/page.js`, sin tocar lógica), Organization «Culto Racional» en el JSON-LD, `<lastmod>` en el sitemap (11 direcciones), `Content-Signal: search=yes, ai-input=yes, ai-train=no` en robots.txt y nueva página `app/terminos/page.js` (texto aprobado por Josué el 2026-12-03), enlazada en el pie, Contacto, Quiénes somos y llms.txt. Commit `a8d88f8`. PUBLICADO y verificado en vivo el 2026-12-03 (todo en 200, canonical, Organization, lastmod, Content-Signal). Falta: tercer escaneo.
 
 ## SIGUIENTE SESIÓN (empezar aquí) — tercer escaneo del 2026-12-04: 80/100, grado B (antes 71 C, 47 D)
-Propuesto a Josué, pendiente de su sí:
-1. Teléfono y dirección en la ficha Organization: recomendado NO publicarlos (privacidad). Solo si Josué lo pide.
-2. `sameAs` (perfiles oficiales): preguntar a Josué qué redes o canales enlazar con Culto Racional. No inventarlos.
-3. Enlaces «Quiénes somos» y «Términos»: ya están en el HTML de la portada (`<nav>` fija en `app/ClientShell.js`), pero el escáner no los detecta. Propuesta: cambiar `<nav>` por `<footer>` estándar.
-4. Encabezado `Link` hacia `/llms.txt`: una línea en `public/.htaccess` (`Header add Link ...`, Hostinger con mod_headers).
+Hecho el 2026-12-04 (out/ subido por Josué):
+1. Teléfono y dirección: Josué dijo que no hace falta. No se publican.
+2. `sameAs`: canales de YouTube FE (UC_dKjn-moXnteX4C4KbwOxA) e IA Web App (UCnkpqsXRu84GUU1TAbX-K-A) en la ficha Organization de `app/layout.js`.
+3. `<nav>` cambiado por `<footer className="pie-info">` en `app/ClientShell.js`; panel de vidrio ligero a la derecha, subido (bottom 120px) para no tapar los carros; «ESBDGG Ecosistema» primero y sin flecha, movido desde la izquierda (estilos `.pie-info` en `globals.css`).
+4. `Header add Link "</llms.txt>; rel=describedby"` en `public/.htaccess`.
 Descartado por ahora: Markdown para agentes, WebMCP y tarjeta MCP (no aportan a esta web).
-Después: compilar, Josué sube `out/`, verificar en vivo, commit y push, cuarto escaneo.
+Después: cuarto escaneo.

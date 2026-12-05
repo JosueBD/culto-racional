@@ -20,40 +20,13 @@ export default function ClientShell({ children }) {
 
       <SoundToggle />
 
-      <a href="https://store-esbdgg.com/pages/esbdgg-ecosistema"
-        style={{
-          position: "fixed",
-          bottom: "20px",
-          left: "20px",
-          zIndex: 1000,
-          color: "white",
-          fontSize: "13px",
-          textDecoration: "none",
-          opacity: 0.7,
-        }}
-      >
-        ESBDGG Ecosistema →
-      </a>
-
-      <nav aria-label="Información del sitio"
-        style={{
-          position: "fixed",
-          bottom: "20px",
-          right: "20px",
-          zIndex: 1000,
-          display: "flex",
-          flexDirection: "column",
-          alignItems: "flex-end",
-          gap: "4px",
-          fontSize: "13px",
-          opacity: 0.7,
-        }}
-      >
-        <a href="/quienes-somos/" style={{ color: "white", textDecoration: "none" }}>Quiénes somos</a>
-        <a href="/contacto/" style={{ color: "white", textDecoration: "none" }}>Contacto</a>
-        <a href="/terminos/" style={{ color: "white", textDecoration: "none" }}>Términos de uso</a>
-        <a href="/politica-de-privacidad/" style={{ color: "white", textDecoration: "none" }}>Política de Privacidad</a>
-      </nav>
+      <footer aria-label="Información del sitio" className="pie-info">
+        <a href="https://store-esbdgg.com/pages/esbdgg-ecosistema">ESBDGG Ecosistema</a>
+        <a href="/quienes-somos/">Quiénes somos</a>
+        <a href="/contacto/">Contacto</a>
+        <a href="/terminos/">Términos de uso</a>
+        <a href="/politica-de-privacidad/">Política de Privacidad</a>
+      </footer>
     </AudioProvider>
   );
 }
